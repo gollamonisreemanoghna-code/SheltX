@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@keyframes goldShimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.gold-shimmer {
+  background: linear-gradient(
+    90deg,
+    #0d0d0d 0%,
+    rgba(197, 160, 89, 0.22) 35%,
+    rgba(197, 160, 89, 0.35) 50%,
+    rgba(197, 160, 89, 0.22) 65%,
+    #0d0d0d 100%
+  );
+  background-size: 200% 100%;
+  animation: goldShimmer 1.6s infinite linear;
+}
+
+.gold-glow {
+  box-shadow: 0 0 20px rgba(197, 160, 89, 0.15);
+}
+
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
